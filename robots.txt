@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mohiadeen-ameer.com/blogs/sitemap.xml
